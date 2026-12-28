@@ -1,0 +1,32 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Chess3DS · SD-Import</title>
+<style>body{background:#191f25;color:#eff5fa;font:17px/1.5 system-ui}main{background:#303941;border-radius:20px;max-width:36rem;padding:2rem;margin:6vh auto}a,strong{color:#9ed6ff}h1{font-size:1.7rem}button,input{padding:.8rem;border:0;border-radius:.6rem;box-sizing:border-box;font:inherit;width:100%;margin:.5rem 0}button{background:#97d2ff;color:#102031;font-weight:650;cursor:pointer}output{font:bold 1.4rem monospace;color:#96daff;overflow-wrap:anywhere}#next{border-top:1px solid #728699;margin-top:1rem}</style></head>
+<body><main><strong>Chess3DS &nbsp; / &nbsp; Lichess</strong><h1>Prepare an encrypted SD transfer</h1>
+<p>Create a personal API token at <a href="https://lichess.org/account/oauth/token" target="_blank" rel="noopener noreferrer">Lichess</a>. For online play, allow only <b>board:play</b>. Never enter your password here.</p>
+<label>Personal API token<input id="secret" autocomplete="off" type="password" maxlength="192"></label>
+<button id="make">Encrypt and save locally</button>
+<output id="message"></output><section id="next" hidden><p>Copy <b>lichess.import</b> to <b>3ds/Chess3DS/</b> (Full) or <b>3ds/Chess3DS-Lichess/</b> (Lichess Edition). Choose SD import on your 3DS, then enter the 32 digits above. Keep this code separate from the SD card.</p>
+<button onclick="location.reload()">Code ausblenden</button></section>
+<p>Encryption runs offline in this browser. Close this tab after importing.</p></main>
+<script>
+document.getElementById('make').onclick=async()=>{
+    const el=document.getElementById('secret'),msg=document.getElementById('message'),next=document.getElementById('next');
+    next.hidden=true;
+    const raw=el.value.trim();el.value='';
+    if(!/^[a-zA-Z0-9._~-]{12,192}$/.test(raw)){msg.textContent='Enter a valid API token.';return;}
+    try{
+        const rand=n=>crypto.getRandomValues(new Uint8Array(n));
+        let digits='';while(digits.length<32){const x=rand(1)[0];if(x<250)digits+=x%10;}
+        const encode=s=>new TextEncoder().encode(s);
+        const key=await crypto.subtle.importKey('raw',await crypto.subtle.digest('SHA-256',encode(digits)),'AES-GCM',false,['encrypt']);
+        const iv=rand(12);
+        const ct=new Uint8Array(await crypto.subtle.encrypt({name:'AES-GCM',iv},key,encode(raw)));
+        const link=document.createElement('a');link.download='lichess.import';
+        link.href=URL.createObjectURL(new Blob([iv,ct.slice(-16),ct.slice(0,-16)],{type:'application/octet-stream'}));
+        link.click();setTimeout(()=>URL.revokeObjectURL(link.href),3000);
+        msg.textContent=digits.match(/.{4}/g).join(' ');next.hidden=false;
+    }catch{msg.textContent='Encryption unavailable. Open the local file in a current browser.';}
+};
+</script></body></html>

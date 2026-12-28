@@ -1,0 +1,64 @@
+#pragma once
+namespace art {
+inline bool cool=false;
+inline int bg=0x242925;
+inline int navBg=0x1b201d;
+inline int panel=0x343b36;
+inline int activePanel=0x424f46;
+inline int edge=0x4c584e;
+inline int green=0x9bd661;
+inline int pressed=0x638f3a;
+inline int muted=0xcbd3ca;
+inline int white=0xf4f5ee;
+inline int light=0xeee8cb;
+inline int dark=0x789666;
+inline int lastTile=0xe0ce63;
+inline int warning=0xe9a64c;
+inline int errorRed=0xde655e;
+inline int teal=0x628b82;
+inline int selection=0xbde57c;
+inline int primaryFill=0x43652d;
+inline int primaryActive=0x416b31;
+inline int ink=0x172214;
+inline int blue=0x8dd3f2;
+inline int checkTile=0xe99077;
+inline int checkOutline=0xa7272b;
+inline int hintBorder=0x345926;
+inline int rankInk=0x35432f;
+inline int tabAccent=0xa9df70;
+inline int pastTile=0xb6b35a;
+inline int lowTime=0xfaab7c;
+inline void applyPalette(bool on){
+    cool=on;
+    bg=on?0x22262c:0x242925;
+    navBg=on?0x191f25:0x1b201d;
+    panel=on?0x303941:0x343b36;
+    activePanel=on?0x414e5a:0x424f46;
+    edge=on?0x526272:0x4c584e;
+    green=on?0x86c8ff:0x9bd661;
+    pressed=on?0x35618a:0x638f3a;
+    muted=on?0xbdcad5:0xcbd3ca;
+    white=on?0xf1f4f7:0xf4f5ee;
+    light=on?0xe4ceae:0xeee8cb;
+    dark=on?0x987653:0x789666;
+    lastTile=on?0xe8c876:0xe0ce63;
+    warning=on?0xf7bc68:0xe9a64c;
+    errorRed=on?0xff887e:0xde655e;
+    teal=on?0x816248:0x628b82;
+    selection=on?0x8ac9f8:0xbde57c;
+    primaryFill=on?0x335e85:0x43652d;
+    primaryActive=on?0x385f83:0x416b31;
+    ink=on?0x101d29:0x172214;
+    blue=on?0x99d9ff:0x8dd3f2;
+    checkTile=on?0xe99077:0xe99077;
+    checkOutline=on?0xa7272b:0xa7272b;
+    hintBorder=on?0x284766:0x345926;
+    rankInk=on?0x4c361f:0x35432f;
+    tabAccent=on?0x92ceff:0xa9df70;
+    pastTile=on?0xc6ab68:0xb6b35a;
+    lowTime=on?0xfaab7c:0xfaab7c;
+}
+constexpr float menuFont=.53f,listFont=.46f,listDetail=.40f,captionFont=.44f;
+constexpr float titleFont=.64f,cardFont=.60f,detailFont=.50f,tabFont=.49f;
+constexpr int fadeMs=115,moveMs=160;
+}

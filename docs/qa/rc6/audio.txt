@@ -1,0 +1,36 @@
+NDSP + OpenDSP init=00000000
+PASS Disabled device safe before init
+PASS classify legal move
+PASS classify en passant capture
+PASS classify check
+PASS classify castle
+PASS classify underpromotion
+PASS result for either color
+PASS test tone (peak 8841, nonzero 16948, idle 1)
+PASS move (peak 12865, nonzero 4890, idle 1)
+PASS capture (peak 13709, nonzero 4070, idle 1)
+PASS check (peak 10382, nonzero 4994, idle 1)
+PASS castle (peak 12470, nonzero 10070, idle 1)
+PASS promotion (peak 13074, nonzero 10242, idle 1)
+PASS mate (peak 10332, nonzero 4992, idle 1)
+PASS win (peak 8146, nonzero 13134, idle 1)
+PASS loss (peak 8158, nonzero 15610, idle 1)
+PASS draw (peak 8178, nonzero 14254, idle 1)
+PASS warning (peak 7443, nonzero 11664, idle 1)
+PASS start (peak 13194, nonzero 6788, idle 1)
+PASS menu (peak 4716, nonzero 3108, idle 1)
+PASS mate then result (peak 10407, nonzero 18108, idle 1)
+Outcome window: onset 2913, mate 2684, win 7118, peak 8210, loud 763
+PASS result is audible after the mate clip ends
+PASS master mute (peak 0, nonzero 0, idle 1)
+PASS explicit preview with master off (peak 8842, nonzero 16946, idle 1)
+PASS chess switch (peak 0, nonzero 0, idle 1)
+PASS menu switch (peak 0, nonzero 0, idle 1)
+PASS warning switch (peak 0, nonzero 0, idle 1)
+PASS volume zero (peak 0, nonzero 0, idle 1)
+PASS volume 100 (peak 14731, nonzero 16984, idle 1)
+PASS volume 30 (peak 4422, nonzero 16906, idle 1)
+PASS volume scaling
+PASS suspended (peak 0, nonzero 0, idle 1)
+PASS resume (peak 4420, nonzero 16920, idle 1)
+33/33 passed

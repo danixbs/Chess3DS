@@ -1,0 +1,348 @@
+PASS Review badges loaded
+PASS Pieces and all icon regions
+PASS Other edition lock blocks assistance without copying account
+PASS Lichess direct onboarding
+FRAME welcome 17341 us/paired frame free linear 30092032 bytes
+PASS Skip login
+FRAME home 19261 us/paired frame free linear 30092032 bytes
+FRAME settings 19268 us/paired frame free linear 30092032 bytes
+PASS Open appearance
+FRAME appearance 18904 us/paired frame free linear 30092032 bytes
+PASS Save Green by touch
+PASS Restart preserves theme and skips setup
+FRAME green 17454 us/paired frame free linear 30092032 bytes
+PASS Switch to Classic with A
+PASS Back to Settings
+FRAME pass-play 18877 us/paired frame free linear 30092032 bytes
+PASS Local move before mate
+PASS Local move before mate
+PASS Local move before mate
+PASS Local mating move
+PASS Local mate triggers audio immediately during board hold
+PASS Local timer starts when the move is applied
+PASS Local mate immediately stops clock and keeps board
+PASS Local result ignores early touch and B
+FRAME local-final 19523 us/paired frame free linear 30092032 bytes
+PASS Local result at 1500 ms
+PASS Aborted table skips pause
+FRAME computer-setup 19223 us/paired frame free linear 30092032 bytes
+PASS Touch online lobby
+FRAME token 19170 us/paired frame free linear 30092032 bytes
+PASS PKCE RFC7636 vector
+PASS Reject insecure callback
+PASS PS random + PKCE, verifier not exposed
+FRAME oauth 19173 us/paired frame free linear 30092032 bytes
+PASS Bad state rejected
+PASS QR encoder + quirc synthetic camera roundtrip
+PASS Code consumed once
+PASS Expired authorization rejected
+PASS Cancelled authorization
+PASS Encrypted SD transfer
+PASS Modified envelope rejected
+PASS Encrypted console vault
+PASS Interrupted vault update recovers backup
+PASS Vault update after interruption
+PASS Local auth dispatch and reject control data
+PASS Invalid account
+PASS OAuth reply verifies account before enabling play
+PASS Missing board scope
+PASS Failed login restore keeps uncertain state locked
+PASS Fixture account and real ratings fields
+PASS Restore on restart
+FRAME lobby 18918 us/paired frame free linear 30092032 bytes
+FRAME setup 19269 us/paired frame free linear 30092032 bytes
+PASS Starts casual
+PASS No blitz seeks or bullet
+PASS Rated seek form only, no network
+PASS Fragments, multiple messages and heartbeats
+PASS Oversize stream rejected
+FRAME time-menu 19066 us/paired frame free linear 30092032 bytes
+PASS Open event stream before seek
+FRAME search 18825 us/paired frame free linear 30092032 bytes
+PASS Seek dispatched
+PASS Cancel seek and check pairing
+PASS Direct challenge form
+PASS Match found, platform switch locked
+PASS gameFull assigns color and turn
+PASS Silent board stream timeout and early clock sample
+PASS Allow more time during TLS establishment
+PASS Blank keepalive refreshes timer without a JSON update
+PASS Fast first reconnect with bounded backoff
+PASS White e2 shows e3 and e4, no other squares
+PASS Legal moves setting off
+FRAME targets 19828 us/paired frame free linear 30092032 bytes
+PASS B clears targets
+PASS A selects knight and shows both legal jumps
+PASS Immediate preview, authoritative game unchanged
+FRAME sending 19212 us/paired frame free linear 30092032 bytes
+PASS No move hints while waiting
+PASS Touch sends UCI, no optimistic move
+PASS Reject duplicate send
+PASS HTTP alone does not confirm board
+PASS Keep healthy stream while waiting for gameState
+FRAME diagnostics 19049 us/paired frame free linear 30092032 bytes
+FRAME latency 19265 us/paired frame free linear 30092032 bytes
+PASS Non-position event does not close the game stream
+PASS Confirmed server event clears preview and measures delay
+PASS Invalid suffix preserves board and notation
+PASS Rollback malformed multi-ply suffix
+PASS First reconnect completes after short backoff
+PASS Knight selectable after recovery
+PASS Duplicate state and server clock
+FRAME match 18810 us/paired frame free linear 30092032 bytes
+FRAME actions 19269 us/paired frame free linear 30092032 bytes
+PASS Clock keeps running in menu, no engine
+PASS Reject draw
+PASS Corrupt state triggers reconnect
+PASS Reconnected full position
+PASS Bishop diagonal from f1 opens after e4
+PASS Resignation requires confirmation
+PASS Online win triggers audio immediately during board hold
+PASS Server result and automatic save
+PASS Online result stops clocks before reveal
+FRAME online-final 19548 us/paired frame free linear 30092032 bytes
+PASS Online result ignores early input through 1499 ms
+PASS Online result at 1500 ms
+FRAME result 19235 us/paired frame free linear 30092032 bytes
+PASS Stable library ID, no bot stat
+PASS No duplicate import
+PASS PGN with original case-sensitive ID
+PASS Filter ongoing games, resume offered
+FRAME resume 16784 us/paired frame free linear 30092032 bytes
+PASS Resume by ID
+PASS Other unsupported ongoing game keeps fair play locked
+PASS Draw preserves final position
+PASS Only verified empty account clears remaining game lock
+PASS Sign out clears local state
+PASS King to rook notation
+PASS Change account without persisting
+FRAME inbox 16916 us/paired frame free linear 30092032 bytes
+FRAME invite 19147 us/paired frame free linear 30092032 bytes
+PASS Incoming human invitation
+PASS Explicit acceptance
+PASS Black down a knight on rotated board
+FRAME black-material 17523 us/paired frame free linear 30092032 bytes
+PASS Full snapshot resets both material columns
+PASS Black from account ID
+PASS Rotated black board shows e6 and e5
+FRAME black-targets 19031 us/paired frame free linear 30092032 bytes
+PASS Black touch mapping
+PASS Rejected POST does not move
+PASS Failed command resolved by authoritative snapshot
+PASS Explicit abort request before both first moves
+PASS Offer draw after confirmation
+PASS Accept offered draw after confirmation
+PASS Rejected abort and draw acknowledgement never decide the game
+PASS Explicit resignation
+PASS Aborted game not a win or loss
+PASS Promotion requires human selection
+FRAME piece-promotion 16756 us/paired frame free linear 30092032 bytes
+PASS Knight promotion UCI
+PASS Stream loss keeps fair play locked
+PASS Server confirms knight on reconnect
+PASS Promotion and captured rook count together
+PASS Saved game survives replay
+PASS New selection possible before old HTTP reply
+PASS One manual reply while old request closes
+PASS Dispatch buffered move once
+PASS Missing stream echo after ACK triggers resync
+PASS Reconnect without replaying POST
+PASS Empty square cannot start a move
+PASS No stream reset during slow POST
+PASS Stream proof wins over late HTTP failure
+PASS Player down a pawn
+PASS Capture highlighted on occupied square
+FRAME capture-targets 17667 us/paired frame free linear 30092032 bytes
+PASS Uncertain send keeps receiving updates
+PASS Late stream confirms ambiguous POST exactly once
+PASS Snapshot discards unconfirmed preview, no automatic resend
+PASS No stale marker on vacated source
+PASS Only a new tap can resubmit
+PASS Stream ends while move POST is still in flight
+PASS Resume game independently of outstanding command
+PASS Early snapshot cannot unlock duplicate submission
+PASS Stream catches up after POST and reconnect race
+PASS May plan move during opponent turn
+PASS Manual premove waits without request
+PASS Cancel premove
+FRAME premove 18048 us/paired frame free linear 30092032 bytes
+PASS Confirmed opponent move releases premove
+PASS Second premove recorded
+PASS Captured knight cancels premove without POST
+PASS Both legal castling targets
+PASS Pin restricts legal targets
+PASS En passant destination
+PASS One target for four promotion choices
+PASS No targets while synchronizing
+PASS Isolated account transport
+PASS Rapid 480s / direct Blitz 180s limits
+PASS Custom time, color and rating range
+PASS Invalid seek options fail closed
+PASS Direct challenge clock in seconds
+FRAME more 19482 us/paired frame free linear 30092032 bytes
+FRAME options 19276 us/paired frame free linear 30092032 bytes
+PASS Disable premoves across restarts
+FRAME people 18215 us/paired frame free linear 30092032 bytes
+FRAME directory 19275 us/paired frame free linear 30092032 bytes
+PASS Recently challenged player saved locally
+PASS Player status from official API
+FRAME player 18885 us/paired frame free linear 30092032 bytes
+PASS Local favorite and verified online status
+FRAME friend 19259 us/paired frame free linear 30092032 bytes
+PASS Friend invite requested once
+PASS Wait for invitation ID if cancelled during POST
+PASS Explicit challenge cancellation by returned ID
+PASS Confirm pairing after cancellation
+PASS One notification per incoming ID in lobby
+FRAME incoming 17563 us/paired frame free linear 30092032 bytes
+PASS Cancelled challenge removed and next shown
+PASS Expired challenge removed
+PASS Explicit decline
+PASS Double start does not create another seek
+PASS Simultaneous gameStart wins cancel race
+PASS Restart with unfinished game blocks other platform and engine
+PASS Different account cannot clear saved game lock
+PASS Allow slow initial snapshot
+PASS Heartbeat without gameFull cannot stall forever
+PASS Full state clears first snapshot deadline
+PASS Explicit casual takeback request
+PASS Cannot request a second takeback
+FRAME confirm 19178 us/paired frame free linear 30092032 bytes
+PASS Expired offer cannot turn acceptance into new offer
+PASS Clock milliseconds converted once for UI and PGN
+PASS Captured pawn and material balance
+PASS No takeback request or abort for active rated game
+PASS Premove disabled during opponent turn
+PASS Touch cancellation without submission
+PASS Claims only after server countdown
+PASS Opponent return clears claims
+FRAME claims 18780 us/paired frame free linear 30092032 bytes
+PASS Explicit victory claim
+PASS Claim draw requires server decision
+FRAME takeback 19145 us/paired frame free linear 30092032 bytes
+PASS Decline server takeback offer
+PASS Accept server takeback after confirmation
+PASS Takeback rebuilds material, side and notation
+PASS No negative clock or local timeout
+PASS Suspend freezes input and keeps lock
+FRAME reconnecting 19079 us/paired frame free linear 30092032 bytes
+PASS Wake checks ongoing games and reopens original stream
+PASS Wake resumes confirmed position
+FRAME online-game 18961 us/paired frame free linear 30092032 bytes
+PASS Never infer rating changes
+FRAME material-final 18388 us/paired frame free linear 30092032 bytes
+PASS Server-only results and duration to last move
+FRAME victory 19154 us/paired frame free linear 30092032 bytes
+PASS Rematch prefills opposite color and requires explicit Send
+FRAME rematch 19236 us/paired frame free linear 30092032 bytes
+PASS Premove promotion waits for piece
+PASS Explicit knight premove is revalidated and sent once
+PASS Only server timeout ends match
+FRAME defeat 17364 us/paired frame free linear 30092032 bytes
+PASS Puzzles X opens bot selector
+FRAME bots 18367 us/paired frame free linear 30092032 bytes
+PASS Lichess AI options
+FRAME ai 19250 us/paired frame free linear 30092032 bytes
+PASS Native bots reachable
+PASS Stylus preview with no early move
+FRAME drag 19240 us/paired frame free linear 30092032 bytes
+PASS Single e4 on release
+PASS Outside drop cancels
+PASS Illegal drop cancels
+PASS Rotated e5 drag
+PASS Castle by drag
+PASS En passant by drag
+PASS Promotion waits for choice
+PASS Promotion confirmed once
+FRAME endings 18910 us/paired frame free linear 30092032 bytes
+PASS Studies accepts only public IDs or links
+PASS Study chapters and offline SD reopen
+FRAME study 18359 us/paired frame free linear 30092032 bytes
+PASS Step through chapter
+FRAME openings 19143 us/paired frame free linear 30092032 bytes
+PASS Second opening page
+FRAME lesson 19019 us/paired frame free linear 30092032 bytes
+PASS Black opening practice starts with White move
+PASS Drag in opening practice
+PASS Offline ECO and name
+FRAME practice 18975 us/paired frame free linear 30092032 bytes
+FRAME channels 19265 us/paired frame free linear 30092032 bytes
+FRAME puzzles 19270 us/paired frame free linear 30092032 bytes
+FRAME puzzle-menu 19270 us/paired frame free linear 30092032 bytes
+PASS Rated read waits while daily is pending
+PASS Release once after daily finishes
+PASS Check ongoing before rated exercise
+PASS Rated puzzle request
+PASS Online puzzle starts after setup ply
+FRAME rated 19758 us/paired frame free linear 30092032 bytes
+PASS Rated puzzle single journaled submission
+PASS Server-provided rating and change
+PASS No duplicate result
+PASS Next rated puzzle after confirmed round
+PASS Wrong legal move records one loss
+PASS Interrupted POST switches to read-only history
+PASS Unresolved puzzle kept on SD across restart
+PASS History resolves uncertain result without resubmission
+FRAME dashboard 17197 us/paired frame free linear 30092032 bytes
+PASS Account puzzle dashboard
+FRAME activity 19191 us/paired frame free linear 30092032 bytes
+PASS Puzzle history reads NDJSON
+PASS Load ratings only on profile request
+PASS Rating history monthly index and full range
+FRAME rating-trend 18993 us/paired frame free linear 30092032 bytes
+PASS 90 day filter excludes earlier rating
+PASS Single-day puzzle history
+PASS Back to profile from graph
+PASS Empty ratings do not invent points
+PASS Leap-day validation
+PASS AI level control and color
+PASS Server AI uses regular board and fair play lock
+ENGINE sf=1 dt=1748 depth=4 best=Qg7# actual=Qg7# eval=29999 played=29999
+PASS Stockfish Qg7 mate in one
+ENGINE sf=1 dt=51 depth=4 best=Qg2 Kh7 Qg7# actual=Qb7 Kg8 Qg7# eval=29997 played=29997
+PASS Stockfish Qb7, Kg8, Qg7 mate in two
+ENGINE sf=1 dt=45 depth=4 best=Qh4# actual=Qh4# eval=-29999 played=-29999
+PASS Stockfish Black Qh4 mate
+ENGINE sf=1 dt=1347 depth=12 best=e4 d5 e5 d4 actual=e4 d5 e5 d4 eval=25 played=25
+PASS Stockfish initial position played vs best
+PASS Previous server judgment matches played ply
+FRAME analysis 17243 us/paired frame free linear 30092032 bytes
+PASS Review opens Cloud at selected position
+PASS Return from Cloud keeps review cursor
+PASS Bot premove stored without playing early
+PASS Native bot executes legal premove only once
+PASS Skip running games and allow standard FEN replays
+PASS Bound public scan even when no replays are ready
+PASS Arena schedule from public endpoint
+PASS Standard Arena filter with clock and player count
+FRAME tournaments 19729 us/paired frame free linear 30092032 bytes
+FRAME upcoming 19266 us/paired frame free linear 30092032 bytes
+PASS Upcoming tournaments from cache
+PASS Arena detail by selected event ID
+PASS Standings and featured game
+FRAME standings 19110 us/paired frame free linear 30092032 bytes
+PASS Delayed spectator FEN, no player commands
+FRAME spectator 19166 us/paired frame free linear 30092032 bytes
+PASS Tournament game export and standard filter
+FRAME event-games 19134 us/paired frame free linear 30092032 bytes
+PASS Open tournament PGN in replay
+FRAME arena-replay 18991 us/paired frame free linear 30092032 bytes
+PASS Swiss standings by ID with server-side limit
+PASS Swiss half points and no stale Arena stream
+FRAME swiss 19126 us/paired frame free linear 30092032 bytes
+PASS Public rapid leaderboard
+FRAME leaders 19208 us/paired frame free linear 30092032 bytes
+PASS Leaderboard opens public profile
+PASS No spectator stream or login left open
+PASS Remove local player lists and sign out
+PASS Auto orient as Black
+PASS White orientation
+FRAME computer 19359 us/paired frame free linear 30092032 bytes
+FRAME computer-green 19266 us/paired frame free linear 30092032 bytes
+PASS Local tap commits move
+PASS Local undo before reply
+FRAME claim 17135 us/paired frame free linear 30092032 bytes
+PASS Pause shows optional claim
+PASS Touch claims local draw
+PASS 429 global backoff
+Done
