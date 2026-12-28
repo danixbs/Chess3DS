@@ -2,7 +2,7 @@
 
 # Chess3DS
 
-**1.0.0-rc.6 · Independent Nintendo 3DS homebrew · Hardware verification pending**
+**1.0.0-rc.6 · Independent Nintendo 3DS homebrew · Release candidate**
 
 Play a local game, solve a puzzle or review a finished game on two native screens. Read the position on the upper display and move pieces on the lower touchscreen. Play offline without an account.
 
@@ -28,6 +28,18 @@ This is a **pre-release**. Back up your SD card before trying it. Start offline 
 
 The Lichess Board client implements challenges, matchmaking, server AI, clocks, manual premoves, reconnect and server-confirmed results. Rated puzzles, optional account permissions, authenticated opening queries and online play require further real-account testing. They are **not verified end to end on this candidate**.
 
+## Install with Universal-Updater
+
+1. Back up your SD card. In Universal-Updater, open **Settings → Select UniStore → +**. Choose the QR scanner and scan the code below.
+2. Select **Chess3DS** in the store list, open the game and install **Chess3DS.3dsx**. Keep the console online until the download finishes.
+3. Start **Chess3DS** through the Homebrew Launcher. Select **Connect to Lichess** for online play or **Start offline** to play locally.
+
+![Scan in Universal-Updater to add the Chess3DS store](unistore/Chess3DS-QR.png)
+
+[UniStore URL for manual entry](https://raw.githubusercontent.com/danixbs/Chess3DS/main/unistore/Chess3DS.unistore) · [Setup for online play](#connect-to-lichess)
+
+This is the project's own UniStore. You can switch back to Universal-DB under **Select UniStore**. Both the QR and SD methods install the same Lichess release candidate. The store writes only `/3ds/Chess3DS-Lichess/Chess3DS-Lichess.3dsx` on your SD card, even if you have a custom 3DSX directory. If interrupted, repeat the download before launching.
+
 ## Install or update
 
 1. Use a Nintendo 3DS system with the Homebrew Launcher already installed. Back up the SD card.
@@ -39,7 +51,7 @@ The Lichess Board client implements challenges, matchmaking, server AI, clocks, 
 
 ## Test scope
 
-The production binary started in Azahar with an Old 3DS profile. Separate instrumented builds passed [270 board and interface checks](docs/qa/rc6/lichess.txt) and [33 audio checks](docs/qa/rc6/audio.txt). This includes simulated server messages and mixer measurements. Real account play, Wi-Fi latency, launcher behavior and speaker output on physical hardware still need verification for this build. Try a casual game before considering rated play.
+The production binary started in Azahar with an Old 3DS profile. Separate instrumented builds passed [270 board and interface checks](docs/qa/rc6/lichess.txt) and [33 audio checks](docs/qa/rc6/audio.txt). This includes simulated server messages and mixer measurements. The project owner reports that RC 6 runs on a physical 3DS. Installation through Universal-Updater, live account play, Wi-Fi latency and speaker output still need separate verification. Try a casual game before considering rated play.
 
 ![Simulated game showing a three-point material deficit](docs/rc6/black-material.png)
 
@@ -82,4 +94,4 @@ Chess3DS is an independent, unofficial homebrew project. It is not affiliated wi
 
 The project is distributed under [GPL-3.0-or-later](LICENSE), with [third-party notices](THIRD_PARTY_NOTICES.md) and [asset credits](ASSET_CREDITS.md). Thanks to the Stockfish authors, Lichess contributors, devkitPro community, OpenDSP, Nayuki and quirc authors.
 
-**AI disclosure.** Development used extensive AI assistance across source code, interface and sound design, tooling, documentation and tests. The project still requires human review, real account verification and physical console testing.
+**AI disclosure.** Development used extensive AI assistance across source code, interface and sound design, tooling, documentation and tests. The project still requires human review, real account verification and further physical console testing.

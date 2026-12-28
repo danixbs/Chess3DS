@@ -1,0 +1,51 @@
+{
+  "storeInfo": {
+    "title": "Chess3DS",
+    "author": "danixbs",
+    "description": "Independent Chess3DS releases for the Homebrew Launcher.",
+    "url": "https://raw.githubusercontent.com/danixbs/Chess3DS/main/unistore/Chess3DS.unistore",
+    "file": "Chess3DS.unistore",
+    "sheet": "Chess3DS.t3x",
+    "sheetURL": "https://raw.githubusercontent.com/danixbs/Chess3DS/main/unistore/Chess3DS.t3x",
+    "version": 3,
+    "revision": 1,
+    "bg_index": -1,
+    "bg_sheet": -1
+  },
+  "storeContent": [
+    {
+      "info": {
+        "title": "Chess3DS",
+        "author": "danixbs",
+        "description": "Play on Lichess, challenge offline bots and train with 100,000 puzzles.",
+        "category": [
+          "game"
+        ],
+        "console": [
+          "3DS"
+        ],
+        "version": "1.0.0-rc.6",
+        "last_updated": "2026-12-28 at 12:38 (UTC)",
+        "license": "GPL-3.0-or-later",
+        "llm_generation": "yes",
+        "icon_index": 0,
+        "sheet_index": 0,
+        "installed_files": [
+          "sdmc:/3ds/Chess3DS-Lichess/Chess3DS-Lichess.3dsx"
+        ],
+        "releasenotes": "Lichess Edition, release candidate 6. Includes material scores and a short pause before the result. Online play requires a Lichess account. See the GitHub release for sources, notices and setup."
+      },
+      "Chess3DS.3dsx": {
+        "size": "12.27 MiB",
+        "type": "prerelease",
+        "script": [
+          {
+            "type": "downloadFile",
+            "file": "https://github.com/danixbs/Chess3DS/releases/download/v1.0.0-rc.6/Chess3DS-1.0.0-rc.6.3dsx",
+            "output": "sdmc:/3ds/Chess3DS-Lichess/Chess3DS-Lichess.3dsx"
+          }
+        ]
+      }
+    }
+  ]
+}
